@@ -3,6 +3,8 @@
 ## Functional Component Hierarchy
 
 * Root
-** App
-*** Header
-*** MainPage
+  * App
+    * Header
+    * MainPage
+
+## Header
