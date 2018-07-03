@@ -6,4 +6,4 @@ Welcome to the Mead wiki!
 * [Database Schema](schema)
 * [Routes](routes)
 * [Sample State](sample-state)
-* Component Hierarchy with Wireframes(component-hierarchy)
+* [Component Hierarchy with Wireframes](component-hierarchy)
