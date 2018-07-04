@@ -4,4 +4,4 @@
 * Follows and feed
 * Likes
 * Bonus: Topics/categories
-* Bonus: Bookmarks
+* Bonus: Search
