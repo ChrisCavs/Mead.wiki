@@ -59,17 +59,17 @@
 + index on `follower_id`
 + index on `followed_id`
   
-## `likes`
+## `claps`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `likeable_id`     | integer   | not null, indexed, foreign key |
-| `likeable_type`   | string    | not null                       |             
+| `clapable_id`     | integer   | not null, indexed, foreign key |
+| `clapable_type`   | string    | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `likeable_id` references `stories` or `comments` (polymorphic)
-+ index on `[:likeable_id, :user_id], unique: true`
++ `clapable_id` references `stories` or `comments` (polymorphic)
++ index on `[:clapable_id, :user_id], unique: true`
 + index on `:user_id, unique: true`
