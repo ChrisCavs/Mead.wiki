@@ -24,7 +24,7 @@
         body: '',
         image_url: '',
         author_id: 1,
-        likes: 20
+        claps: 20
       }
     },
     
@@ -34,7 +34,7 @@
         authorId: 2,
         storyId: 1,
         body: '',
-        likes: 20
+        claps: 20
       }
     }
 
