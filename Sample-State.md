@@ -33,7 +33,8 @@
         id: 1,
         authorId: 2,
         storyId: 1,
-        body: ''
+        body: '',
+        likes: 20
       }
     }
 
