@@ -31,6 +31,7 @@
         claps: 20
       }
     },
+
     popularStories: {
       100: {
         id: 100,
@@ -54,7 +55,8 @@
   errors: {
     login: ["Incorrect username/password"],
     storyForm: ["Body cannot be left blank"]
-  }
+  },
+
   session: {
     currentUserId: 1
   }
