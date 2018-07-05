@@ -19,6 +19,7 @@
 ### `stories`
 + `GET /api/stories` - returns relevant stories (filtered by `data`/`params`)
 + `GET /api/stories/:id` - returns story
++ `GET /api/stories/popular` - returns 5 popular stories, based on karma
 + `POST /api/stories` - creates a story
 + `PATCH /api/stories/:id` - edit a story
 + `DELETE /api/stories/:id` - remove a story
