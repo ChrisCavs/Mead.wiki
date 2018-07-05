@@ -10,7 +10,7 @@
 + `GET /api/users` - returns user information for search feature and stories authors
 + `GET /api/users/:id` - returns user
 + `POST /api/users` - sign up
-+ `PATCH /api/users/:id - edits user profile
++ `PATCH /api/users/:id` - edits user profile
 
 ### `session`
 + `POST /api/session` - log in
