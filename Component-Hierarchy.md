@@ -8,3 +8,15 @@
     * MainPage
 
 ## Header
+* Header
+  * Components:
+    * Search
+    * RightNav
+
+## MainPage
+* MainPage
+  * Components:
+    * Homepage
+    * Feed Index
+    * Profile
+    * Story Index
