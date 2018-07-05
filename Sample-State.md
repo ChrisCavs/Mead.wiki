@@ -43,12 +43,8 @@
 
   UI: {
     loading: true/false,
-    currentUser: {
-      id: 1,
-      name: 'John',
-
-    },
-    modalShow: false
+    currentUserId: 1,
+    modalShow: true/false
   },
 
   errors: {
