@@ -17,9 +17,9 @@
 * MainPage
   * Components:
     * Homepage
-    * Feed Index
+    * Feed
     * Profile
-    * Story Index
+    * Story
 
 ## Homepage
 * Homepage
@@ -28,13 +28,13 @@
 
 ![](https://i.imgur.com/Qx7xLlR.png)
 
-## Feed Index
-* Feed Index
+## Feed
+* Feed
   * Components:
-    * Feed Index Title
-    * Feed Index Content
+    * Feed Title
+    * Feed Content
 
-![](https://i.imgur.com/2pyQsHU.png)
+
 
 ## Profile
 * Profile
@@ -44,15 +44,15 @@
 
 ![](https://i.imgur.com/GVBTw0x.png)
 
-## Story Index
-* Story Index
+## Story
+* Story
   * Components:
     * User Item
-    * Story Social Index
-    * Story Content Item
-    * Story Comments Index
+    * Story Social
+    * Story Content
+    * Story Comments
 
-![](https://i.imgur.com/n9qkIGu.png)
+
 
 ## Search
 * Search
