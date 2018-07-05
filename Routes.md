@@ -45,8 +45,6 @@
 
 ## Frontend Routes
 + `/` - Homepage
-+ `/login`
-+ `/signup`
 + `/feed` - user feed (based on follows)
 + `/users/:userId` - user profile
 + `/stories/new` - create a story
