@@ -9,6 +9,7 @@
 ### `users`
 + `GET /api/users` - returns user information for search feature and stories authors
 + `GET /api/users/:id` - returns user (for profile)
++ `GET /api/users/:id/feed` - returns stories based on user follows
 + `POST /api/users` - sign up
 + `PATCH /api/users/:id` - edits user profile
 
