@@ -7,14 +7,9 @@
       1: {
         id: 1,
         name: '',
-        email: '',
         image_url: '',
-        authoredStoryIds: [],
-        followedUserIds: [],
-        followedUserStoryIds: [],
-        followsIds: []
       }
-    }
+    },
 
     stories: {
       1: {
