@@ -44,6 +44,20 @@
 + `story_id` references `stories`
 + index on `author_id`
 + index on `story_id`
+
+## `followings`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `follower_id`     | integer   | not null, indexed, foreign key | 
+| `followed_id`     | integer   | not null, indexed, foreign key |            
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `follower_id` and `followed_id` references `users`
++ index on `[:follower_id, :followed_id], unique: true`
++ index on `follower_id`
++ index on `followed_id`
   
 ## `likes`
 | column name       | data type | details                        |
