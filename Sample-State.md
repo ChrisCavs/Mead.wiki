@@ -8,6 +8,8 @@
         id: 1,
         name: '',
         image_url: '',
+        bio: '',
+        authored_stories: []
       }
     },
 
