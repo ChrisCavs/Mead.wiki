@@ -21,13 +21,12 @@
         id: 1,
         title: '',
         subtitle: '',
-        body: '',
         image_url: '',
         author_id: 1,
         claps: 20
       }
     },
-    
+
     comments: {
       1: {
         id: 1,
@@ -36,20 +35,33 @@
         body: '',
         claps: 20
       }
+    },
+    popularStories: {
+      100: {
+        id: 100,
+        title: '',
+        subtitle: '',
+        image_url: '',
+        author_id: 1,
+        claps: 20
+      }
     }
-
-    popularStories: []
   },
 
   UI: {
-    loading: true/false,
-    currentUserId: 1,
-    modalShow: true/false
+    loading: true / false,
+    modalShow: {
+      show: true / false,
+      page: 'login' / 'signup'
+    }
   },
 
   errors: {
     login: ["Incorrect username/password"],
     storyForm: ["Body cannot be left blank"]
+  }
+  session: {
+    currentUserId: 1
   }
 }
 ```
