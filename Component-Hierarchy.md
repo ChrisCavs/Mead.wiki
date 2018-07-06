@@ -34,7 +34,7 @@
     * Feed Title
     * Feed Content
 
-
+![](https://i.imgur.com/OxOxK5O.png)
 
 ## Profile
 * Profile
@@ -52,7 +52,7 @@
     * Story Content
     * Story Comments
 
-
+![](https://i.imgur.com/YcckdDi.png)
 
 ## Search
 * Search
