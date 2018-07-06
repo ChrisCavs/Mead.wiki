@@ -7,7 +7,7 @@ Mead, a Medium clone, is a social media application that allows users to publicl
 ### 2. New account creation, login, and guest/demo login
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't use certain features without logging in (creating chirps & likes)
+  + Users can't use certain features without logging in (creating/viewing stories, likes)
 
 ### 3. Stories
   + Logged in users can create stories
