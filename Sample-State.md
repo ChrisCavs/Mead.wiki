@@ -48,10 +48,6 @@
 
   UI: {
     loading: true / false,
-    modalShow: {
-      show: true / false,
-      page: 'login' / 'signup'
-    }
   },
 
   errors: {
@@ -61,6 +57,10 @@
 
   session: {
     currentUserId: 1
+  },
+
+  modal: {
+    reveal: 'login' / 'signup'
   }
 }
 ```
